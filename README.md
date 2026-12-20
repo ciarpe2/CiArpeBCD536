@@ -1,0 +1,48 @@
+# CiArpeBCD536 – Windows companion for the Uniden BCD536HP (BETA)
+
+<img src="img/icon.png" width="96" align="right">
+
+**Beta testers wanted: owners of a Uniden BCD536HP with the Uniden WiFi module.**
+
+![CiArpeBCD536 main window (simulated scanner)](img/window_en.png)
+
+CiArpeBCD536 is a free beta test version of a Windows program that controls and listens to the
+Uniden BCD536HP scanner over your home WiFi network. It comes from
+[CiArpeSDS](https://github.com/ciarpe2/CiArpeSDS), our program for the Uniden SDS200.
+
+> **Important:** this beta has **never been tried on a real BCD536HP** – we don't own one.
+> The BCD536HP with the WiFi module uses the same network mechanisms as the SDS200, so most things
+> should work, but every function still has to be confirmed on a real scanner. That is why we need you.
+
+## What it does (to be verified on a real scanner)
+- Scanner audio on the PC over WiFi
+- "Now listening" panel: frequency, mode, system, department, channel, signal
+- Scan control: hold, resume, avoid, jump to a channel
+- Channel list from the scanner, direct frequency (Quick Search Hold)
+- Search, Close Call and Discovery buttons
+- Drawn front panel with keys and VOLUME/SQUELCH knobs
+- Recordings, set scanner clock from the PC, list editor (USB)
+- Example list with 30 public US channels (NOAA weather, marine, aviation, FRS/GMRS, ham calling)
+
+There is **no RF waterfall**: the BCD536HP doesn't have one.
+
+## Download
+Latest beta: **[Releases](https://github.com/ciarpe2/CiArpeBCD536/releases/latest)** – `CiArpeBCD536_beta.zip`
+(check it against `SHA256SUMS.txt`).
+
+- Free beta, no purchase, no activation. It expires after one month; then download the newer version.
+- Windows 10 or 11, on the same home network as the scanner.
+- Windows may say "Unknown publisher": *More info → Run anyway*.
+- Without a scanner you can look around with `CiArpeBCD536.exe --simulatore` (simulated scanner).
+
+## How to help
+Read **[BETA_TESTER_GUIDE.md](BETA_TESTER_GUIDE.md)** (11 short checks, 15–30 minutes).
+Then press **"📋 Log for testers"** in the program and email the ZIP from your Desktop to
+**ciarpeservizio@gmail.com**, with your firmware version and what worked or didn't.
+
+## Notes
+- The program only sends a command when you press a button. Before writing a channel list it always saves a copy on the PC.
+- Uniden and BCD536HP are trademarks of their owners. CiArpeBCD536 is not affiliated with Uniden.
+
+CiArpe – also makes [CiArpeSDS](https://www.criservizi.it/ciarpesds/en/) (Uniden SDS200) and
+[CiArpeConnect](https://ciarpe2.github.io/CiArpeConnect-SDRconnect/) (SDR receiver and decoders).
