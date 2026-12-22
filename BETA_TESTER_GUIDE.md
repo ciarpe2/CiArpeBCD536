@@ -66,7 +66,7 @@ diagnostics, and your program settings WITHOUT the scanner IP address, PIN, FTP 
 position. It contains no audio recordings and no channel list.
 
 Known limits of this beta
-- Never tried on a real BCD536HP: some commands may answer ERR or do nothing.
+- Only partly tried on a real BCD536HP (firmware 1.28.16): audio, list, status, display and Avoid work; other commands may still answer ERR or do nothing.
 - The front panel drawing is our own approximate drawing, not a photo.
 - The menu-driven functions (range search, Close Call, Discovery) use the SDS200 menu names: they are the
   most likely to need fixes on the BCD536HP.

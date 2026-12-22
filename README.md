@@ -10,9 +10,10 @@ CiArpeBCD536 is a free beta test version of a Windows program that controls and 
 Uniden BCD536HP scanner over your home WiFi network. It comes from
 [CiArpeSDS](https://github.com/ciarpe2/CiArpeSDS), our program for the Uniden SDS200.
 
-> **Important:** this beta has **never been tried on a real BCD536HP** – we don't own one.
-> The BCD536HP with the WiFi module uses the same network mechanisms as the SDS200, so most things
-> should work, but every function still has to be confirmed on a real scanner. That is why we need you.
+> **First real-scanner test (0.1.1):** on a BCD536HP with firmware 1.28.16 a tester confirmed model and
+> firmware detection, reading the favorites list, status, display, Avoid and WiFi audio.
+> The other functions (search, Close Call, Discovery, recordings, list editor) still have to be confirmed
+> on a real scanner – we don't own one. That is why we need you.
 
 ## What it does (to be verified on a real scanner)
 - Scanner audio on the PC over WiFi
