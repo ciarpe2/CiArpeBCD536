@@ -27,11 +27,14 @@ Uniden BCD536HP scanner over your home WiFi network. It comes from
 
 There is **no RF waterfall**: the BCD536HP doesn't have one.
 
-## Known limits (0.1.2)
+## New in 0.1.3
+- "Number tag" field: jump straight to a channel by its number tag (Uniden JNT command). Not yet confirmed on a real scanner.
+- Position on the map for any frequency, analog too: right-click a channel in the list. Never automatic.
+
+## Known limits
 - With the interface size below 100% the Flightradar24 and DMR maps fill only part of their area: keep 100% if you use the maps.
 - Favorites and settings files are read and written only over the USB cable, not over WiFi.
-- Number tags (Channel, number, Channel) work from the CHANNEL button in the listening area, not yet from the drawn front panel.
-- After changing the interface size to 100%, close the program and start it again by hand.
+- Frequency positions are shown on the map of the DMR tab, not on the aircraft map.
 
 ## Download
 Latest beta: **[Releases](https://github.com/ciarpe2/CiArpeBCD536/releases/latest)** – `CiArpeBCD536_beta.zip`
