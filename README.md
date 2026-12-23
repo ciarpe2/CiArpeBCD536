@@ -30,7 +30,8 @@ There is **no RF waterfall**: the BCD536HP doesn't have one.
 ## Known limits (0.1.2)
 - With the interface size below 100% the Flightradar24 and DMR maps fill only part of their area: keep 100% if you use the maps.
 - Favorites and settings files are read and written only over the USB cable, not over WiFi.
-- Number tags work from the drawn front panel (Channel, number, Channel); not yet confirmed on a real scanner.
+- Number tags (Channel, number, Channel) work from the CHANNEL button in the listening area, not yet from the drawn front panel.
+- After changing the interface size to 100%, close the program and start it again by hand.
 
 ## Download
 Latest beta: **[Releases](https://github.com/ciarpe2/CiArpeBCD536/releases/latest)** – `CiArpeBCD536_beta.zip`
