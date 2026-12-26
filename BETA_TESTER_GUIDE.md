@@ -4,7 +4,7 @@ CiArpeBCD536 – notes for beta testers (Uniden BCD536HP)
 Thank you for trying CiArpeBCD536!
 
 IMPORTANT – PLEASE READ
-- This is a BETA TEST version. It has NEVER been tried on a real BCD536HP: we do not own one.
+- This is a BETA TEST version. It has only been partly tried on a real BCD536HP: we do not own one.
 - It comes from CiArpeSDS, our program for the SDS200. The BCD536HP with the Uniden WiFi module uses the
   same mechanisms over the network (commands on UDP port 50536 and RTSP audio), so most things should work,
   but every command still has to be confirmed on a real scanner. That is what we need your help for.
@@ -45,6 +45,8 @@ For each step, note OK / NOT OK and anything strange. The code in [brackets] is 
     (left click = press, right click = long press) and turn the VOLUME and SQUELCH knobs with the mouse
     wheel. Note every key that does nothing or does something different from the real key.
     The layout of the drawn panel is approximate: tell us if something is in the wrong place.
+    New in 0.1.4: press Channel, type a number tag, press Channel again: does the scanner go to that
+    channel? When you hold, do SYS, DEPT or CHAN turn red in the HOLD row?
  8. [QSH] Direct frequency: type a frequency (e.g. 162.550) and press LISTEN. The scanner should go to
     Quick Search Hold on that frequency.
  9. [MENU] Search, Close Call, Discovery: try each button once. Does the scanner start the right mode?

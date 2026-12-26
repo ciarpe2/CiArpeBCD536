@@ -27,9 +27,10 @@ Uniden BCD536HP scanner over your home WiFi network. It comes from
 
 There is **no RF waterfall**: the BCD536HP doesn't have one.
 
-## New in 0.1.3
-- "Number tag" field: jump straight to a channel by its number tag (Uniden JNT command). Not yet confirmed on a real scanner.
-- Position on the map for any frequency, analog too: right-click a channel in the list. Never automatic.
+## New in 0.1.4
+- The Channel key of the drawn panel sends the scanner's real key: number tags as on the scanner (Channel, number, Channel). Not yet confirmed on a real scanner.
+- HOLD row in "Now listening": SYS, DEPT and CHAN turn red while the scanner reports a hold. Not yet confirmed on a real scanner.
+- Error messages in English; updating keeps the airband transcription package.
 
 ## Known limits
 - With the interface size below 100% the Flightradar24 and DMR maps fill only part of their area: keep 100% if you use the maps.
