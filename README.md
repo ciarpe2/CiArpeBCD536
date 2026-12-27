@@ -32,7 +32,7 @@ There is **no RF waterfall**: the BCD536HP doesn't have one.
 - Number tag: the program tells you when a menu open on the scanner blocks it. The field is confirmed on a real BCD536HP with all three numbers (1-1-1).
 - Airband transcription (separate package, experimental, English only, it can be wrong): US and Canadian airlines, grouped flight numbers, most N-registrations.
 
-Still to confirm from 0.1.4: the real Channel key of the drawn panel (Channel, number, Channel) and the HOLD row.
+Confirmed on a real BCD536HP by a tester: the Channel key of the drawn panel (Channel, number, Channel) and the HOLD row, both from 0.1.4.
 
 ## Known limits
 - With the interface size below 100% the Flightradar24 and DMR maps fill only part of their area: keep 100% if you use the maps.

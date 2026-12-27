@@ -7,9 +7,9 @@ What changes from 0.1.4:
 - **Number tag:** if a menu is open on the scanner the tag may be refused. The program now says so: close the menu and try again.
 - **Airband transcription** (separate package, **experimental, English only, it can be wrong**): more airline callsigns, US and Canada included, flight numbers said in groups ("american twelve thirty four" = AAL1234) and most US registrations such as N345AB. *Checked on our own test phrases, not on real North American traffic.* If you already have the package, you don't need to download it again.
 
-Confirmed by a tester on a real BCD536HP (with 0.1.3): the "Number tag" field with all three numbers, list-system-channel, for example 1-1-1.
+Confirmed by a tester on a real BCD536HP (0.1.3): the "Number tag" field with all three numbers, list-system-channel, for example 1-1-1. Also confirmed, from 0.1.4: Channel-number-Channel on the drawn panel and the HOLD row.
 
-To confirm on a real BCD536HP: does the audio still skip? Channel-number-Channel on the drawn panel, and the HOLD row. If you try them, please send us the "Log for testers" and tell us how far the scanner is from the WiFi router.
+To confirm on a real BCD536HP: does the audio still skip? Please send us the "Log for testers" and tell us how far the scanner is from the WiFi router.
 
 Known limits:
 - With the program's interface size below 100% the Flightradar24 and DMR maps fill only part of their area. Keep 100% if you use the maps.
