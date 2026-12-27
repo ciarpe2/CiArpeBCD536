@@ -41,6 +41,8 @@ For each step, note OK / NOT OK and anything strange. The code in [brackets] is 
  5. [AVD] Press AVOID on a channel. Is it skipped? It comes back by itself after 15 minutes.
  6. [RTSP] Press "🔊 Audio scanner" (scanner audio on the PC). Does the audio play within 2-3 seconds? Any drop-outs
     or delay over WiFi? How long is the delay compared with the scanner speaker?
+    New in 0.1.5: with an unsteady WiFi the audio should skip less. Does it still skip, and how far is
+    the scanner from the WiFi router?
  7. [KEY, VOLSQL, STS] Drawn front panel. Is the drawn display a copy of the real one? Press each key
     (left click = press, right click = long press) and turn the VOLUME and SQUELCH knobs with the mouse
     wheel. Note every key that does nothing or does something different from the real key.
@@ -73,4 +75,8 @@ Known limits of this beta
 - The menu-driven functions (range search, Close Call, Discovery) use the SDS200 menu names: they are the
   most likely to need fixes on the BCD536HP.
 - WiFi audio: the BCD536HP accepts one audio client at a time, like the SDS200.
+- Number tag field: confirmed by a tester with all three numbers (1-1-1). If a menu is open on the scanner the tag
+  may be refused: close the menu and try again.
+- Airband transcription is a separate package, experimental, English only, and can be wrong. It has not been
+  checked on real North American traffic.
 - Uniden and BCD536HP are trademarks of their owners; CiArpeBCD536 is not affiliated with Uniden.

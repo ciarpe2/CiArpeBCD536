@@ -27,10 +27,12 @@ Uniden BCD536HP scanner over your home WiFi network. It comes from
 
 There is **no RF waterfall**: the BCD536HP doesn't have one.
 
-## New in 0.1.4
-- The Channel key of the drawn panel sends the scanner's real key: number tags as on the scanner (Channel, number, Channel). Not yet confirmed on a real scanner.
-- HOLD row in "Now listening": SYS, DEPT and CHAN turn red while the scanner reports a hold. Not yet confirmed on a real scanner.
-- Error messages in English; updating keeps the airband transcription package.
+## New in 0.1.5
+- WiFi audio: when the sound arrives in bursts, a longer reserve (up to 0.6 s) loses less of it. Not yet confirmed on a real scanner.
+- Number tag: the program tells you when a menu open on the scanner blocks it. The field is confirmed on a real BCD536HP with all three numbers (1-1-1).
+- Airband transcription (separate package, experimental, English only, it can be wrong): US and Canadian airlines, grouped flight numbers, most N-registrations.
+
+Still to confirm from 0.1.4: the real Channel key of the drawn panel (Channel, number, Channel) and the HOLD row.
 
 ## Known limits
 - With the interface size below 100% the Flightradar24 and DMR maps fill only part of their area: keep 100% if you use the maps.
