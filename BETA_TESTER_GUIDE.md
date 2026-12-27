@@ -38,10 +38,14 @@ For each step, note OK / NOT OK and anything strange. The code in [brackets] is 
     channel in the table: does the scanner go to that channel? [JPM]
  4. [HLD] Hold: press "Hold channel" (or CHANNEL). Does HOLD appear on the scanner? "Resume scan":
     does it scan again?
- 5. [AVD] Press AVOID on a channel. Is it skipped? It comes back by itself after 15 minutes.
+ 5. [AVD] Press AVOID in "Now listening". Is the channel skipped? It comes back by itself after 15 minutes
+    (you can change the time). "Clear all timed AVOIDs" brings them all back, one at a time.
+    New in 0.1.6: AVOID on the drawn panel is the scanner's real key. Try it first on a channel you don't
+    need: one click = temporary Avoid? Two quick clicks = permanent? Right-click (long press) with a
+    channel on hold = which Avoids does the scanner clear?
  6. [RTSP] Press "🔊 Audio scanner" (scanner audio on the PC). Does the audio play within 2-3 seconds? Any drop-outs
     or delay over WiFi? How long is the delay compared with the scanner speaker?
-    New in 0.1.5: with an unsteady WiFi the audio should skip less. Does it still skip, and how far is
+    Since 0.1.5, with an unsteady WiFi the audio should skip less. Does it still skip, and how far is
     the scanner from the WiFi router?
  7. [KEY, VOLSQL, STS] Drawn front panel. Is the drawn display a copy of the real one? Press each key
     (left click = press, right click = long press) and turn the VOLUME and SQUELCH knobs with the mouse

@@ -27,15 +27,20 @@ Uniden BCD536HP scanner over your home WiFi network. It comes from
 
 There is **no RF waterfall**: the BCD536HP doesn't have one.
 
-## New in 0.1.5
-- WiFi audio: when the sound arrives in bursts, a longer reserve (up to 0.6 s) loses less of it. Not yet confirmed on a real scanner.
-- Number tag: the program tells you when a menu open on the scanner blocks it. The field is confirmed on a real BCD536HP with all three numbers (1-1-1).
-- Airband transcription (separate package, experimental, English only, it can be wrong): US and Canadian airlines, grouped flight numbers, most N-registrations.
+## New in 0.1.6
+- AVOID on the drawn panel is the scanner's real key, with no time limit; the one in "Now listening" is still the timed one.
+- New button "Clear all timed AVOIDs".
+- Choose a channel's position with a click on the map, and copy coordinates from the map.
+- "Go to tag" shows its result right under the field; the number boxes in Settings accept digits directly.
+- Airband transcription (separate package, experimental, English only, it can be wrong): the beginning of a long sentence is no longer lost.
+
+The new functions have been tried with our simulator only, not yet on a real BCD536HP.
 
 Confirmed on a real BCD536HP by a tester: the Channel key of the drawn panel (Channel, number, Channel) and the HOLD row, both from 0.1.4.
 
 ## Known limits
 - With the interface size below 100% the Flightradar24 and DMR maps fill only part of their area: keep 100% if you use the maps.
+- WiFi audio can still skip on some networks or PCs; the cause is not known yet.
 - Favorites and settings files are read and written only over the USB cable, not over WiFi.
 - Frequency positions are shown on the map of the DMR tab, not on the aircraft map.
 
