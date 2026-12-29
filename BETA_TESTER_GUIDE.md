@@ -43,6 +43,8 @@ For each step, note OK / NOT OK and anything strange. The code in [brackets] is 
     New in 0.1.6: AVOID on the drawn panel is the scanner's real key. Try it first on a channel you don't
     need: one click = temporary Avoid? Two quick clicks = permanent? Right-click (long press) with a
     channel on hold = which Avoids does the scanner clear?
+    New in 0.1.7: in Settings set a maximum time on a channel. Do the seconds left count down, and does
+    the scan move on when they end? If you can, try it on a trunked system too (talkgroup).
  6. [RTSP] Press "🔊 Audio scanner" (scanner audio on the PC). Does the audio play within 2-3 seconds? Any drop-outs
     or delay over WiFi? How long is the delay compared with the scanner speaker?
     Since 0.1.5, with an unsteady WiFi the audio should skip less. Does it still skip, and how far is

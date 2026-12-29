@@ -27,7 +27,14 @@ Uniden BCD536HP scanner over your home WiFi network. It comes from
 
 There is **no RF waterfall**: the BCD536HP doesn't have one.
 
-## New in 0.1.6
+## New in 0.1.7
+- **Maximum time on a channel:** it now counts the whole stay, pauses included. It works even if the other two times are off, and it shows the seconds left. When it ends, the channel is avoided for the time set in Settings and scanning moves on.
+- It also covers **talkgroups on trunked systems** (not yet tried on a real scanner: please tell us if it moves on).
+- **DMR map:** the label of the station on the air is always in front of the others.
+- **Positions:** you can give one from the list of radios too (right-click). On a trunked site in your list it applies to all its frequencies. A position given in the channel list is now used by the DMR map.
+- A few labels that stayed in Italian are now in English.
+
+### New in 0.1.6
 - AVOID on the drawn panel is the scanner's real key, with no time limit; the one in "Now listening" is still the timed one.
 - New button "Clear all timed AVOIDs".
 - Choose a channel's position with a click on the map, and copy coordinates from the map.
