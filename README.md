@@ -27,9 +27,23 @@ Uniden BCD536HP scanner over your home WiFi network. It comes from
 
 There is **no RF waterfall**: the BCD536HP doesn't have one.
 
-## New in 0.1.7
+## New in 0.1.8
+- **Permanent Avoid:** two or three seconds after the AVOID key, and when the scanner is held on a channel, the program reads the Avoid state back from the scanner and updates the channel list and the button (conventional channels). A timed AVOID that ends should no longer remove a permanent one.
+- **"Last" in the channel list:** it now also follows the sites of trunked systems (system, site and voice frequency) and channels such as 446.00625, whose last digits the scanner cuts off.
+- **Waveform size:** one size for the aircraft page and one for the other pages, kept after a restart. The first start of a new version still uses the standard layout.
+- **Radiosondes:** in Auto the page opens by itself only if SondeHub shows a sonde on that frequency, seen in the last 30 minutes within 250 km of the home position you set. The Sondes button always works.
+- **DMR map:** new option in Settings, off by default, to open it in Auto on the frequencies you gave a position to.
+- **List editor:** character encoding, line endings and quotes in names are kept; one Undo for an action on several rows; unsaved changes are no longer lost when you switch to USB mode or close the program.
+- **Scanner commands:** RESUME goes back to scanning after a Quick Search Hold; timed AVOIDs are forgotten only when the scanner confirms; faster closing when the scanner does not answer; profiles work with systems that have the same name.
+- **Remote page:** requests coming from other sites are refused, and five wrong PINs lock it for a while.
+
+After the update the remote page on a phone asks for the PIN once more. These changes have been tried with our simulator only, not yet on a real BCD536HP.
+
+Confirmed on a real BCD536HP by a tester, from 0.1.7: the maximum time on a channel and the double AVOID.
+
+### New in 0.1.7
 - **Maximum time on a channel:** it now counts the whole stay, pauses included. It works even if the other two times are off, and it shows the seconds left. When it ends, the channel is avoided for the time set in Settings and scanning moves on.
-- It also covers **talkgroups on trunked systems** (not yet tried on a real scanner: please tell us if it moves on).
+- It also covers **talkgroups on trunked systems** (only talkgroups in your favorites list: for the others the scanner refuses the command).
 - **DMR map:** the label of the station on the air is always in front of the others.
 - **Positions:** you can give one from the list of radios too (right-click). On a trunked site in your list it applies to all its frequencies. A position given in the channel list is now used by the DMR map.
 - A few labels that stayed in Italian are now in English.

@@ -45,6 +45,9 @@ For each step, note OK / NOT OK and anything strange. The code in [brackets] is 
     channel on hold = which Avoids does the scanner clear?
     New in 0.1.7: in Settings set a maximum time on a channel. Do the seconds left count down, and does
     the scan move on when they end? If you can, try it on a trunked system too (talkgroup).
+    New in 0.1.8: double AVOID on a conventional channel: does it turn red in the list after 2-3 seconds?
+    Does it stay so when you move away and come back with a hold? Does "Last" change for a DMR site and
+    for a 446 MHz channel?
  6. [RTSP] Press "🔊 Audio scanner" (scanner audio on the PC). Does the audio play within 2-3 seconds? Any drop-outs
     or delay over WiFi? How long is the delay compared with the scanner speaker?
     Since 0.1.5, with an unsteady WiFi the audio should skip less. Does it still skip, and how far is
